@@ -238,33 +238,22 @@ CSS:
     }
 
 ### ファイル名：JavaScriptファイル
-ページごとのJavaScriptコードは原則として、 calare-＊＊＊.js のようなファイル名とします。(＊＊＊: ページ名)
+ページごとのJavaScriptコードは原則として、 ■■■-▲▲▲.js のようなファイル名とします。(■■■: プロジェクト名、▲▲▲: ページ名)
 
 例:
-* calare-mypage.js　-　マイページ向けのJavaScript
-* calare-mypage-listpage.js　-　マイページのリストページ向けのJavaScript
-* calare-part-listpanel.js　-　部品(リストパネル)のJavaScript
+* diagram.js　-　ダイアグラムの全体向けのJavaScript
+* diagram-mypage.js　-　ダイアグラムのマイページ向けのJavaScript
 
 （但し、外部製作のライブラリをそのまま利用する場合などはこれに該当しません。）
-
-また、ファイルは原則として/public/js/下に配置します。
 
 ### ファイル名：CSSファイル
-ページごとのCSSファイルは原則として、 calare-＊＊＊.css のようなファイル名とします。(＊＊＊: ページ名)
+ページごとのCSSファイルは原則として、 ■■■-▲▲▲.css のようなファイル名とします。(■■■: プロジェクト名、▲▲▲: ページ名)
 
  例: 
-* calare-mypage.css
-* calare-mypage-listpage.css
-* calare-part-listpanel.css
+* diagram.css　-　ダイアグラムの全体向けのCSS
+* diagram-mypage.css　-　ダイアグラムのマイページ向けのCSS
 
 （但し、外部製作のライブラリをそのまま利用する場合などはこれに該当しません。）
-
-また、ファイルは原則として/public/css/下に配置します。
-
-### ファイル名：LESSファイル
-基本的にCSSと同様です。calare-＊＊＊.less のようなファイル名とします。
-
-また、ファイルは原則として/public/less/下に配置します。
 
 ***
 
