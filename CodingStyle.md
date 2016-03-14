@@ -41,11 +41,14 @@ __気持ちよく、あとあと役に立つコーディングをするための
     /* Perlの場合 */
     package People;
 
-### boolean変数の名前は、is＋○○
+### boolean変数の名前は、is/hasなどから始める
 
-boolean(true/false)な変数の名前には、isを先頭につけましょう。わかりやすくなります。
+boolean(true/false)な変数の名前には、is、has、can などを先頭につけましょう。
 
     var is_logged_in = true;
+    var has_children = false;
+
+参照: http://hensumei.com/archives/312
 
 ### 論理的に関連のある行をまとめる
 論理的に関連のある行をまとめるために、空白行で行間をあけます。
