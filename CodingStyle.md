@@ -13,7 +13,7 @@ __気持ちよく、あとあと役に立つコーディングをするための
 ----
 
 
-# 全般 ＆ その他
+# 全般
 　
 ### 文字コードは原則としてUTF-8
 
@@ -74,7 +74,7 @@ boolean(true/false)な変数の名前には、is/has/can などを先頭につ�
     
     andNowWith(z);
 
-　
+
 
 ----
 
@@ -161,7 +161,9 @@ boolean(true/false)な変数の名前には、is/has/can などを先頭につ�
 
 [CodingStyle-Perl](CodingStyle-Perl)を参照。
 
+
 ----
+
 
 ## 番外
 ### テストを書く
