@@ -51,13 +51,17 @@
 ### 先頭を大文字から
 クラスと、他の変数(インスタンスを含めて)を区別するために、クラスはわかりやすく先頭を大文字にしましょう。
 
-    /* JavaScriptの場合 */
-    var People =  function() {
+```js
+/* JavaScriptの場合 */
+var People =  function() {
 
-    };
+};
+```
 
-    /* Perlの場合 */
-    package People;
+```perl
+/* Perlの場合 */
+package People;
+```
 
 ## 変数名の原則
 
@@ -67,22 +71,25 @@
 
 boolean(true/false)な変数の名前には、is/has/can などを先頭につけましょう。
 
-    var is_logged_in = true;
-    var has_children = false;
+```js
+var is_logged_in = true;
+var has_children = false;
+```
 
 参照: http://hensumei.com/archives/312
 
 ## 論理的に関連のある行をまとめる
 論理的に関連のある行をまとめるために、空白行で行間をあけます。
 
-    doSomethingTo(x);
-    doSomethingElseTo(x);
-    andThen(x);
-    
-    nowDoSomethingWith(y);
-    
-    andNowWith(z);
+```js
+doSomethingTo(x);
+doSomethingElseTo(x);
+andThen(x);
 
+nowDoSomethingWith(y);
+ 
+andNowWith(z);
+```
 
 
 ----
