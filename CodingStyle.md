@@ -185,14 +185,10 @@ Webアプリケーションの開発にも同じことが言えます。自分�
 
 ## 参考および引用
 
-* __Web API 設計のベストプラクティス集 "Web API Design - Crafting Interfaces that Developers Love"__
-    http://d.hatena.ne.jp/cou929_la/20130121/1358776754
-* __スタイルシート1 - スタイル設定の方法__
-    http://www.kanzaki.com/docs/html/htminfo17.html
-* __現代的なPerlの記述方法一覧__
-    http://d.hatena.ne.jp/perlcodesample/20091120/1246679588
-* __Google JavaScript Style Guide 和訳_
-    http://cou929.nu/data/google_javascript_style_guide/
+* [Web API 設計のベストプラクティス集 "Web API Design - Crafting Interfaces that Developers Love"](http://d.hatena.ne.jp/cou929_la/20130121/1358776754)
+* [スタイルシート1 - スタイル設定の方法](http://www.kanzaki.com/docs/html/htminfo17.html)
+* [現代的なPerlの記述方法一覧](http://d.hatena.ne.jp/perlcodesample/20091120/1246679588)
+* [Google JavaScript Style Guide 和訳](http://cou929.nu/data/google_javascript_style_guide/)
 
 
 ----
