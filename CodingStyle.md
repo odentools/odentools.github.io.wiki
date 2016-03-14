@@ -30,6 +30,17 @@ __気持ちよく、あとあと役に立つコーディングをするための
 詳しくは後述の各章を参照してください。
 
 
+### 関数/メソッドの名前は、is/has/can から始める (戻り値が boolean の場合)
+
+戻り値として boolean(true/false)を返す関数/メソッドの名前には、is/has/can を先頭につけましょう。
+
+例:
+
+* JavaScript: キャメルケース(小文字+大文字) -　例: isLoggedIn( )
+* perl: スネークケース(小文字+アンダーバー) -　例: is_logged_in( )
+
+参照: http://hensumei.com/archives/312
+
 ### クラスの名前は、先頭を大文字から
 クラスと、他の変数(インスタンスを含めて)を区別するために、クラスはわかりやすく先頭を大文字にしましょう。
 
@@ -41,9 +52,9 @@ __気持ちよく、あとあと役に立つコーディングをするための
     /* Perlの場合 */
     package People;
 
-### boolean変数の名前は、is/hasなどから始める
+### boolean変数の名前は、is/has/can から始める
 
-boolean(true/false)な変数の名前には、is、has、can などを先頭につけましょう。
+boolean(true/false)な変数の名前には、is/has/can などを先頭につけましょう。
 
     var is_logged_in = true;
     var has_children = false;
