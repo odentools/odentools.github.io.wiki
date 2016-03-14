@@ -270,6 +270,30 @@ CSS:
 
 　
 
+### 文字列におけるクオーテーションの統一
+
+文字列のクオーテーションにはシングルクオートを使用します．
+
+例:
+
+```js
+window.alert('Hello World');
+```
+
+### Strict モードの使用
+
+誤りを防ぐため，なるべく，Strict モードを使用するように心がけましょう．
+
+例:
+```js
+$(function() {
+    'use strict';
+    
+})();
+```
+
+参照: https://developer.mozilla.org/ja/docs/Web/JavaScript/Strict_mode
+
 ### 特にグローバルである必要がない変数は、必ずvarをつけて宣言する
 
 varをつけることでレキシカル変数としましょう。
