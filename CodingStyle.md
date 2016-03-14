@@ -59,7 +59,11 @@
     /* Perlの場合 */
     package People;
 
-## boolean変数の名前は、is/has/can から始める
+## 変数名の原則
+
+変数名の書式は開発言語によって異なります。ここでは共通の原則を説明します。
+
+### is/has/can から始める (boolean変数の場合)
 
 boolean(true/false)な変数の名前には、is/has/can などを先頭につけましょう。
 
