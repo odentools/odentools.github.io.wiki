@@ -59,7 +59,7 @@ var People =  function() {
 ```
 
 ```perl
-/* Perlの場合 */
+# Perlの場合
 package People;
 ```
 
