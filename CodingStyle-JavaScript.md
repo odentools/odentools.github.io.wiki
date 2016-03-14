@@ -1,5 +1,5 @@
 # CodingStyle
-[CodingStyle](コーディングスタイル)
+[コーディングスタイル](CodingStyle)
 
 ## JavaScript
 
@@ -112,4 +112,4 @@ evalは原則として禁止です。また、JSONをパースするときは、
 
 ----
 
-[CodingStyle](コーディングスタイル)
+[コーディングスタイル](CodingStyle)
